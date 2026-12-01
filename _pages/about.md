@@ -30,7 +30,7 @@ Previously, I completed a B.S. in Electrical Engineering at Caltech, and a MPhil
 Selected work
 ----------
 **[Fast mixing of the SYK model at high temperatures](https://arxiv.org/abs/2610.05953)**<br>
-Yiyi Cai, Yongtao Zhan, Alexander Zlokapa
+Yiyi Cai, Yongtao Zhan, Alexander Zlokapa  
 QIP 2027
 
 **[High-temperature fermionic Gibbs states are mixtures of Gaussian states](https://www.arxiv.org/abs/2505.09730)**<br>
